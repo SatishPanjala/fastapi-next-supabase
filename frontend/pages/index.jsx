@@ -6,7 +6,7 @@ export default function Home() {
   const [users, setUsers] = useState(null);
   const [error, setError] = useState(null);
 
-  const BACKEND_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
+  const BACKEND_URL = process.env.NEXT_PUBLIC_API_URL || "https://sample-elysium-fastapi.vercel.app";
 
   const fetchUsers = async () => {
     setLoading(true);
